@@ -1,0 +1,27 @@
+.btn {
+    padding: 16px 40.81px;
+    font-size: 1rem;
+    line-height: 150%;
+    font-weight: 900;
+    border-radius: 29px;
+    color: var(--color-white);
+
+    /* flex */
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.btn_download {
+    &:hover {
+        cursor: pointer;
+        background: #71C0D4 !important;
+    }
+}
+
+.btn_info {
+    &:hover {
+        cursor: pointer;
+        background: #B18BDD !important;
+    }
+}

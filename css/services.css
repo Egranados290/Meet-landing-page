@@ -1,0 +1,98 @@
+.services {
+    padding-block: 32px 64px;
+
+    .container_services {
+        /* flex */
+        display: flex;
+        gap: 64px;
+        align-items: center;
+        flex-direction: column;
+
+        .gallery_images {
+            position: relative;
+            /* grid */
+            display: grid;
+            gap: 16px;
+            grid-template-columns: repeat(2, 1fr);
+
+            img {
+                border-radius: 10px;
+            }
+        }
+
+        .info_services {
+            position: relative;
+            /* flex*/
+            display: flex;
+            gap: 32px;
+            flex-direction: column;
+
+            .content_titles_services {
+                text-align: center;
+
+                /* flex */
+                display: flex;
+                gap: 16px;
+                flex-direction: column;
+
+                .subtitle_services {
+                    font-size: 0.75rem;
+                    letter-spacing: 4px;
+                    font-weight: 900;
+                    line-height: 13px;
+                    text-transform: uppercase;
+                    color: var(--color-cyan-600);
+                }
+
+                .title_services {
+                    font-size: 2rem;
+                    line-height: 35px;
+                    font-weight: 900;
+                    color: var(--color-slate-900);
+                }
+            }
+
+            .description_services {
+                font-size: 1rem;
+                font-weight: 500;
+                line-height: 150%;
+                text-align: center;
+                color: var(--color-slate-600);
+            }
+        }
+    }
+
+
+}
+
+
+@media (width >=48rem) {
+    .services {
+        padding-block: 56px 64px;
+
+        .container_services {
+
+            .gallery_images {
+                gap: 24px;
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .info_services {
+                max-width: 31.5rem;
+
+                .content_titles_services {
+                    padding-inline: 29.5px;
+
+                    .subtitle_services {
+                        line-height: 15px;
+                    }
+
+                    .title_services {
+                        font-size: 2.25rem;
+                        line-height: 40px;
+                    }
+                }
+            }
+        }
+    }
+}
